@@ -1,0 +1,5 @@
+.env
+.env.example
+attendance-bot/Dockerfile
+node_modules
+package-lock.json
